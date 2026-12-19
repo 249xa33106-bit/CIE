@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 56 33% 91%; /* Warm Ivory #F0EFE0 */
+    --foreground: 223 49% 37%; /* Deep Blue #304B8E */
+    --card: 0 0% 100%;
+    --card-foreground: 223 49% 37%;
+    --primary: 207 47% 51%; /* Ocean Blue #4688BD */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 56 33% 91%;
+    --secondary-foreground: 223 49% 37%;
+    --muted: 56 25% 86%;
+    --muted-foreground: 223 25% 45%;
+    --accent: 191 71% 72%; /* Sky Cyan #83D7EA */
+    --accent-foreground: 223 49% 25%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 223 20% 82%;
+    --input: 223 20% 82%;
+    --ring: 207 47% 51%;
+    --radius: 0.75rem;
+  }
+
+  body {
+    background-color: #F0EFE0;
+    color: #304B8E;
+    @apply antialiased selection:bg-[#83D7EA]/40 selection:text-[#304B8E];
+  }
+}
